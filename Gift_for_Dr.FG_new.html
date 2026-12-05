@@ -1,0 +1,125 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The Last Train 🎂 for Doctor G</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff1f5;--ink:#3a1c4d;--pk:#ff7eb6;--lv:#b79cff;--mt:#7fe0c3;--yl:#ffd86b;--card:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#2b1842;--ink:#fff1f8;--card:#4a2c6e}}
+html{height:100%}*{box-sizing:border-box;cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Ctext y='24' font-size='24'%3E🦷%3C/text%3E%3C/svg%3E") 4 4,auto}
+button,[data-a],input{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Ctext y='24' font-size='24'%3E✨%3C/text%3E%3C/svg%3E") 4 4,pointer}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:24px/1.15 VT323,monospace;background-image:radial-gradient(var(--pk) 1.5px,transparent 1.5px);background-size:22px 22px;overflow-x:hidden}
+h1,h2,.px{font-family:'Press Start 2P',monospace;line-height:1.5}
+#bg{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.gf{position:absolute;font:900 34px 'Press Start 2P';color:transparent;-webkit-text-stroke:2px var(--lv);opacity:.35;white-space:nowrap}
+.fl{position:absolute;bottom:-40px;font-size:28px;animation:up linear infinite}@keyframes up{to{transform:translateY(-110vh) rotate(40deg)}}
+.ov{position:fixed;inset:0;z-index:10;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:14px;background:rgba(58,28,77,.92);color:#fff1f8;text-align:center;overflow:auto}
+[hidden]{display:none!important}
+.btn,button{font:14px 'Press Start 2P';background:var(--yl);color:#3a1c4d;border:4px solid #3a1c4d;box-shadow:4px 4px 0 #3a1c4d;padding:10px 12px;margin:4px;transition:.1s}
+.btn:hover,button:hover{transform:translate(-2px,-2px);background:var(--pk);box-shadow:6px 6px 0 #3a1c4d}
+main{position:relative;z-index:1;max-width:1100px;margin:auto;padding:10px 10px 210px}{background:var(--card);border:4px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:10px;margin:10px 0}
+.bar{height:20px;border:3px solid var(--ink);background:#fff;margin:2px 0 6px}.bar i{display:block;height:100%;transition:.3s}
+.hud{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}.hud b{font:10px 'Press Start 2P'}
+.room{background:repeating-conic-gradient(var(--mt) 0 25%,#c9f5e8 0 50%) 0 0/32px 32px;border:4px solid var(--ink);padding:18px;min-height:240px}
+.it,.go,.cell{display:inline-block;background:#fff;color:#3a1c4d;border:3px solid #3a1c4d;padding:6px 10px;margin:6px;transition:.12s;font-size:28px}
+.it[data-a],.go,.cell.go{box-shadow:3px 3px 0 #3a1c4d}.go:hover,.cell.go:hover,.it[data-a]:hover{transform:scale(1.1) rotate(-1deg);background:var(--yl);box-shadow:0 0 0 3px var(--pk),0 0 18px var(--pk)}
+#grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;width:min(94vw,720px)}.cell{margin:0;padding:8px 2px;opacity:.6;font-size:20px;min-height:78px}.cell.go{opacity:1;background:#e8fff7}.cell.me{opacity:1;background:var(--pk)}
+#cv{width:min(96vw,960px);image-rendering:pixelated;border:4px solid #fff;background:#000}#cf{position:fixed;inset:0;pointer-events:none;z-index:50;width:100%;height:100%}
+#msg{background:#fff1f8;color:#3a1c4d;border:4px solid var(--pk);padding:14px;max-width:560px;margin-top:10px;font-size:26px;box-shadow:6px 6px 0 var(--lv)}
+input{font:28px VT323;width:90px;text-align:center;border:3px solid var(--ink);padding:4px}.ink{color:var(--ink)}
+#mini{position:fixed;right:10px;bottom:10px;z-index:5;width:150px;background:#fff;border:4px solid #3a1c4d;box-shadow:4px 4px 0 #b79cff;padding:6px}#mg{position:relative;display:grid;grid-template-columns:repeat(4,1fr)}#mg i{font:normal 12px/1 VT323;background:#e8e0f5;border:2px solid #3a1c4d;margin:-1px;height:26px;display:flex;align-items:center;justify-content:center}#mg i.v{background:#7fe0c3}#pm{position:absolute;width:25%;height:20%;display:flex;align-items:center;justify-content:center;font-size:18px;transition:left .6s ease,top .6s ease;z-index:2;pointer-events:none}
+#rb{width:min(58vw,240px);height:min(58vw,240px);border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff9a9a,#e01b24 55%,#9b0a12);border:8px solid #3a1c4d;box-shadow:0 12px 0 #5a0a10,0 0 40px #ff3b3b;color:#fff;font:22px/1.5 'Press Start 2P';margin:26px;animation:pulse 1s infinite}#rb:hover{background:radial-gradient(circle at 35% 30%,#ffb0b0,#ff2d37 55%,#b00c16)}#rb:active{transform:translateY(10px);box-shadow:0 2px 0 #5a0a10}@keyframes pulse{50%{scale:1.06}}
+#run{position:absolute;left:0;bottom:0;width:100%;height:120px;image-rendering:pixelated;pointer-events:none}@keyframes bob{50%{transform:translateY(-6px)}}@media(max-width:560px){.hud{grid-template-columns:1fr}.gf{font-size:20px}}
+</style></head><body>
+<div id="bg"></div><canvas id="cf"></canvas>
+<div class="ov" id="intro"><h1 style="color:#ffd86b;font-size:clamp(14px,3.6vw,26px)">🎈 Happy Birthday Doctor G 🎈<br><span style="color:#ff9fcb">here’s a little Gift for you :)</span></h1>
+<p id="story" style="max-width:560px;min-height:150px;font-size:27px;margin:18px 0"></p><button id="go">▶ Begin</button><button id="mute" style="font-size:10px">🔊 Sound</button><canvas id="run"></canvas></div>
+<main id="game" hidden><button data-a="wn" style="float:right;background:#ff5c5c;color:#fff;font-size:12px">🏆 Win Now!</button><h2 style="font-size:15px;margin:6px 0">🚂 THE LAST TRAIN <span style="font-size:10px">for Doctor G 🦷</span></h2>
+<div class="card hud" id="hud"></div><div class="card" id="panel"></div><div id="mini"><div class="px" style="font-size:8px;color:#3a1c4d;margin-bottom:4px">🗺️ MINI MAP</div><div id="mg"></div></div></main>
+<div class="ov" id="mapm" hidden><h2 class="px" style="font-size:14px;color:#ffd86b">🗺️ BUILDING MAP</h2><div id="grid"></div><p>Glowing rooms can be reached from here 🌟<br>Icons show what’s inside each room · ❓ = clue (use Inspect)<br>🪜 stairs · 🛗¹ Lift 1 (F1↔F2, rooms 2-3) · 🛗² Lift 2 (F2, F4, F5, room 4: needs fuse + pass)</p><button data-a="x">✖ Close</button></div>
+<div class="ov" id="end" hidden><h2 class="px" style="color:#ff9fcb">💔 Mission Failed</h2><p id="et" style="font-size:26px"></p><button data-a="re">↻ Try Again</button></div>
+<div class="ov" id="wnp" hidden><h2 class="px" style="color:#ffd86b;font-size:15px">🏆 SKIP TO THE BIRTHDAY SURPRISE?</h2><button id="rb" data-a="red">PRESS<br>ME!</button><button data-a="nope" style="font-size:10px">Nah, keep playing</button></div>
+<div class="ov" id="ff" hidden><h2 class="px" style="color:#ffd86b;font-size:clamp(18px,5vw,34px)">⏩ FAST FORWARD ⏩</h2><p id="fft" style="font-size:30px;min-height:40px"></p><div style="width:min(80vw,460px);height:26px;border:4px solid #fff;background:#3a1c4d"><div id="ffb" style="height:100%;width:0;background:repeating-linear-gradient(45deg,#ff7eb6 0 10px,#ffd86b 10px 20px);transition:.35s"></div></div></div>
+<div class="ov" id="ride" hidden><canvas id="cv" width="320" height="180"></canvas><button id="sk" style="font-size:10px">Skip ⏭</button><div id="msg" hidden></div></div>
+<script>
+const $=s=>document.querySelector(s),N={'<':['🗝️','Master Key'],')':['🔋','Energy Pack'],'\\':['🧰','Toolkit'],'*':['🔌','Fuse'],'~':['🐱','Stranded Cat'],';':['🎛️','Control Panel'],'(':['🎫','Lift Pass'],'!':['🤕','Hurt Passenger'],'%':['🩹','Medical Kit'],'$':['💳','Access Card'],'@':['🧺','Cat Carrier'],'&':['🪙','Obs. Token'],'^':['🗄️','Cabinet'],'4':['4️⃣','Clue'],'2':['2️⃣','Clue'],'7':['7️⃣','Clue']};
+const H=["WDD","DDD","LWD","W#D","DDW"],IC={S:'🪜',1:'🛗',2:'🛗',D:'🚪',W:'🪟',L:'🔒'},PK='<*(@%$)\\&';
+let P,en,tm,sc,inv,tr,L2,cat,pas,cab,cl,E,msg,done,mute=0,AC;
+function init(){LG.length=0;V.clear();P=[0,0];en=125;tm=100;sc=0;inv=[];tr=0;L2=cat=pas=cab=done=0;cl={};msg='Find the 🗝️ Master Key on Floor 1, then explore! Tap Inspect 🔍 to search rooms.';E=[[[],['<'],[],[')']],[[],[],['\\'],[]],[[],['4','*'],['~'],[';','(']],[['!'],['%','$'],['2'],[]],[['7','^'],[],['@'],['&']]]}
+function beep(f=600){if(mute)return;try{AC=AC||new AudioContext();[f,f*1.5].forEach((q,i)=>{const o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime+i*.07;o.type=i?'triangle':'square';o.frequency.value=q;g.gain.setValueAtTime(.06,t);g.gain.exponentialRampToValueAtTime(.001,t+.14);o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+.15)})}catch(e){}}
+function jingle(){[523,659,784,1047,784,1047].forEach((q,i)=>setTimeout(()=>beep(q),i*120))}
+const DR=`<svg viewBox="0 0 16 17" width="84" shape-rendering="crispEdges" style="animation:bob 1.2s infinite;flex:none"><rect x="6" y="0" width="4" height="2" fill="#3a1c4d"/><rect x="3" y="1" width="10" height="8" fill="#3a1c4d"/><rect x="7" y="1" width="2" height="1" fill="#c9f5e8"/><rect x="4" y="4" width="8" height="6" fill="#ffdcc2"/><rect x="4" y="3" width="8" height="2" fill="#3a1c4d"/><rect x="11" y="3" width="2" height="2" fill="#ff7eb6"/><rect x="5" y="6" width="2" height="2" fill="#3a1c4d"/><rect x="5" y="6" width="1" height="1" fill="#fff"/><rect x="9" y="6" width="2" height="2" fill="#3a1c4d"/><rect x="9" y="6" width="1" height="1" fill="#fff"/><rect x="4" y="8" width="2" height="1" fill="#ff9fcb"/><rect x="10" y="8" width="2" height="1" fill="#ff9fcb"/><rect x="7" y="9" width="2" height="1" fill="#c0392b"/><rect x="2" y="10" width="12" height="7" fill="#3a1c4d"/><rect x="3" y="10" width="10" height="7" fill="#fff"/><rect x="7" y="10" width="2" height="3" fill="#ff7eb6"/><rect x="5" y="11" width="1" height="4" fill="#7fe0c3"/><rect x="5" y="15" width="2" height="1" fill="#7fe0c3"/><rect x="10" y="12" width="2" height="2" fill="#ffd86b"/></svg>`;
+const rc=$('#run'),rg=rc.getContext('2d');let ry=0,rv=0,rt=0,ob=[],nx=40;
+function runner(){if($('#intro').hidden)return;const w=rc.width=Math.ceil(innerWidth/3),G=34,Q=(x,y,a,b,c)=>{rg.fillStyle=c;rg.fillRect(x|0,y|0,a,b)};rc.height=40;rt++;
+Q(0,G,w,6,'#ff7eb6');for(let x=-((rt*1.5)%12|0);x<w;x+=12)Q(x,G+2,6,2,'#ffd86b');
+if(--nx<0){ob.push({x:w+10,c:Math.random()<.35});nx=70+(Math.random()*60|0)}
+ob.forEach(o=>{o.x-=1.5;if(o.c){Q(o.x+1,G-18+Math.sin(rt/6)*2,6,6,'#ffd86b');Q(o.x+3,G-16+Math.sin(rt/6)*2,2,2,'#fff')}else{Q(o.x,G-8,8,8,'#b5543d');Q(o.x,G-8,8,2,'#e08a5f');Q(o.x+2,G-5,2,2,'#3a1c4d')}
+if(!o.c&&o.x-48<10&&o.x-48>=8&&!ry){rv=3.2;ry=.01;beep(660)}if(o.c&&o.x<46&&o.x>38&&!o.t){o.t=1;beep(1320)}});ob=ob.filter(o=>o.x>-12);
+if(ry>0){rv-=.36;ry+=rv;if(ry<=0){ry=0;rv=0}}
+const x=40,y=G-12-ry,l=ry?0:(rt/5|0)%2;Q(x+3,y-2,3,2,'#3a1c4d');Q(x+1,y,6,3,'#3a1c4d');Q(x+2,y+2,5,4,'#ffdcc2');Q(x+3,y+3,1,1,'#3a1c4d');Q(x+5,y+3,1,1,'#3a1c4d');Q(x+1,y+6,6,3,'#fff');Q(x+3,y+6,2,2,'#ff7eb6');Q(x+2,y+9,2,3-l,'#3a1c4d');Q(x+4,y+9,2,2+l,'#3a1c4d');requestAnimationFrame(runner)}
+const LG=[],V=new Set();const say=m=>{msg=m;LG.unshift(m);LG.length=Math.min(LG.length,6);beep(300);render()};
+function adj(a,b){en=Math.min(125,Math.max(0,en+a));tm=Math.min(100,Math.max(0,tm+b));if(!done&&(en<=0||tm<=0)){done=1;$('#end').hidden=0;$('#et').textContent='You ran out of '+(en<=0?'energy':'time')+'. Score: '+sc+'. Doctor G never gives up!'}}
+function ex(f,r){const o=[];[-1,1].forEach(d=>{const n=r+d;if(n>=0&&n<4){const c=H[f][Math.min(r,n)];if(c!='#')o.push([f,n,c])}});
+if(!r){if([0,1,3].includes(f))o.push([f+1,0,'S']);if([1,2,4].includes(f))o.push([f-1,0,'S'])}
+if(f<2&&(r==1||r==2))[1,2].forEach(n=>o.push([1-f,n,'1']));if(r==3&&[1,3,4].includes(f))[1,3,4].forEach(n=>n!=f&&o.push([n,3,'2']));return o}
+function xc(t){let e=1,m=1;if(t=='W'){e=2;m=1}if(t=='1'||t=='2'){e=inv.includes('(')?0:4;m=inv.includes('(')?0:3}if(t=='L'){e++;m++}return[e,m]}
+function mv(f,r,t){if(t=='L'&&!inv.includes('<'))return say('🔒 Locked! You need the Master Key 🗝️ (Floor 1, Room 2).');
+if(t=='2'){if(L2){if(!inv.includes('('))return say('Lift 2 needs the Lift Pass 🎫 (Floor 3, Room 4).')}else if(tr<1)return say('Lift 2 is broken! Fix it with the Fuse 🔌, or find the Access Card 💳.');else tr--}
+const[e,m]=xc(t);P=[f,r];msg='Moved to Floor '+(f+1)+', Room '+(r+1)+'.';LG.unshift(msg);LG.length=Math.min(LG.length,6);beep(800);adj(-e,-m);render()}
+function ins(){const rm=E[P[0]][P[1]];let n=0;rm.forEach(s=>{if('427'.includes(s)&&!cl[s]){cl[s]=1;sc+=10;n=s}});say(n?'🔍 Clue digit '+n+' found!':'🔍 Nothing new here…')}
+function col(s){const rm=E[P[0]][P[1]];if(inv.length>=10&&')\\&'.indexOf(s)<0)return say('Bag is full!');rm.splice(rm.indexOf(s),1);adj(-1,-1);let t='Collected '+N[s][1]+' '+N[s][0];
+if(s==')'){adj(25,0);t='🔋 +25 energy!'}else if(s=='\\'){adj(0,15);t='🧰 +15 time!'}else if(s=='&'){adj(15,0);t='🪙 +15 energy!'}else{inv.push(s);if(s=='<')sc+=10;if(s=='(')sc+=20;if(s=='$'){tr=3;t+=' (3 emergency Lift-2 rides!)'}}say(t)}
+function use(s){const[f,r]=P;let ok=0;
+if(s=='%'&&f==3&&!r&&!pas){pas=1;sc+=100;ok='🎉 Passenger rescued!'}else if(s=='@'&&f==2&&r==2&&!cat){cat=1;sc+=100;ok='🐱 The cat is safe in the carrier!'}
+else if(s=='*'&&f==2&&r==3&&!L2){L2=1;sc+=20;ok='⚡ Fuse installed — Lift 2 works now!'}else if(s=='^'&&f==4&&r==1&&pas&&cat){ok=1;sc+=200}
+if(!ok)return say(s=='^'?'Rescue the passenger AND the cat first, then use the key at Floor 5, Room 2.':'Can’t use that here yet 🙈');
+inv.splice(inv.indexOf(s),1);adj(-1,-1);if(ok===1){done=1;ride()}else say(ok)}
+function unl(){const v=$('#kp').value;if(cl[4]&&cl[2]&&cl[7]&&v=='427'){cab=1;sc+=40;inv.push('^');say('🗄️ Click! You got the Train Key 🚂🔑')}else say('The cabinet stays locked 🔒 (find all 3 clues, lowest floor first)')}
+function render(){const[f,r]=P,rm=E[f][r];
+$('#hud').innerHTML=`<div><b>⚡ ENERGY ${en}</b><div class=bar><i style="width:${en/1.25}%;background:#ff5c8a"></i></div></div><div><b>⏱ TIME ${tm}</b><div class=bar><i style="width:${tm}%;background:#4cc9f0"></i></div></div><div><b>⭐ SCORE ${sc}</b><div>Code: ${['4','2','7'].map(c=>cl[c]?c:'_').join(' ')} · Rides: ${tr}</div></div>`;
+let h=`<div class=px style="font-size:11px">📍 FLOOR ${f+1} · ROOM ${r+1}</div>${rm.some(s=>'427'.includes(s)&&!cl[s])?'<div style="display:flex;align-items:center;gap:10px;margin:8px 0">'+DR+'<div style="background:#fff;color:#3a1c4d;border:4px solid #3a1c4d;border-radius:26px;padding:10px 16px;font-size:28px;box-shadow:4px 4px 0 #b79cff">💭 Hmm… this room seems sus! Mind inspecting it? 🔍</div></div>':''}<div class=room>`;
+rm.forEach(s=>{if('427'.includes(s)&&!cl[s])return;h+=PK.includes(s)?`<button class=it data-a=col data-v="${s}">${N[s][0]} Take ${N[s][1]}</button>`:`<span class=it>${N[s][0]} ${N[s][1]}</span>`});
+if(!rm.length)h+='<span class=it>🌸 An empty, quiet room</span>';h+=`</div><div class="card ink" style="background:#1d1030;color:#9dffcf;margin:8px 0;font-size:28px"><div class=px style="font-size:10px;color:#ffd86b;margin-bottom:6px">▮ MISSION TERMINAL</div>${(LG.length?LG:[msg]).map((m,i)=>'<div style="opacity:'+(1-i*.15)+'">'+(i?'· ':'▶ ')+m+'</div>').join('')}</div><div class="card ink" style="background:#fff7d6;margin:8px 0">🎯 ${[['Rescue passenger',pas],['Secure cat',cat],['Fix Lift 2',L2],['Open cabinet',cab]].map(o=>(o[1]?'✅ ':'⬜ ')+o[0]).join(' · ')}</div><button data-a=ins>🔍 Inspect <small>(free)</small></button><button data-a=map>🗺️ Map</button>`;
+if(f==4&&!r&&!cab)h+=`<div class=card style="background:#e8fff7"><span class=ink>🗄️ Cabinet code:</span> <input id=kp maxlength=3 inputmode=numeric placeholder=###><button data-a=unl>Unlock</button></div>`;
+h+='<div class=px style="font-size:10px;margin-top:8px">🎒 BAG</div>'+(inv.length?[...new Set(inv)].map(s=>`<button data-a=use data-v="${s}" style="font-size:11px">${s=='^'?'🚂🔑 Train Key':N[s][0]+' '+N[s][1]} · Use</button>`).join(''):' <span style="opacity:.7">empty</span>');
+h+='<div class=px style="font-size:10px;margin-top:8px">🚪 GO TO</div>'+ex(f,r).map(([a,b,t])=>{const[e,m]=xc(t);return`<span class=go data-a=mv data-v="${a},${b},${t}">${IC[t]} F${a+1}-R${b+1} <small>−${e}⚡ −${m}⏱</small></span>`}).join('');$('#panel').innerHTML=h;
+let g='';for(let a=4;a>=0;a--)for(let b=0;b<4;b++){const x=ex(f,r).find(q=>q[0]==a&&q[1]==b),me=a==f&&b==r;g+=`<div class="cell${x?' go':''}${me?' me':''}" ${x?`data-a=mv data-v="${a},${b},${x[2]}"`:''}>F${a+1}·R${b+1} ${(b==0?'🪜':'')+(a<2&&(b==1||b==2)?'🛗¹':'')+(b==3&&[1,3,4].includes(a)?'🛗²':'')}<br>${me?'🦷':x?IC[x[2]]:'·'}<br><small style="font-size:18px">${E[a][b].map(s=>'427'.includes(s)?(cl[s]?s:'❓'):N[s][0]).join('')}</small></div>`}$('#grid').innerHTML=g;mini()}
+function mini(){const g=$('#mg');if(!g.dataset.b){g.dataset.b=1;let h='';for(let a=4;a>=0;a--)for(let b=0;b<4;b++)h+=`<i id="m${a}${b}">${(b==0?'🪜':'')+(a<2&&(b==1||b==2)?'🛗':'')+(b==3&&[1,3,4].includes(a)?'🛗':'')}</i>`;g.innerHTML=h+'<div id=pm>🦷</div>'}V.add(P[0]+''+P[1]);document.querySelectorAll('#mg i').forEach(i=>i.classList.toggle('v',V.has(i.id.slice(1))));const m=$('#pm');m.style.left=P[1]*25+'%';m.style.top=(4-P[0])*20+'%'}
+document.addEventListener('click',e=>{const d=e.target.closest('[data-a]');if(!d)return;const a=d.dataset.a,v=d.dataset.v;beep(700);
+if(a=='mv'){$('#mapm').hidden=1;mv(...v.split(',').map((q,i)=>i<2?+q:q))}else if(a=='col')col(v);else if(a=='use')use(v);else if(a=='ins')ins();else if(a=='unl')unl();else if(a=='map')$('#mapm').hidden=0;else if(a=='x')$('#mapm').hidden=1;else if(a=='re')start();else if(a=='wn')$('#wnp').hidden=0;else if(a=='nope')$('#wnp').hidden=1;else if(a=='red')ffwd()})
+function start(){jingle();init();['#end','#ride','#mapm','#intro','#wnp','#ff'].forEach(s=>$(s).hidden=1);$('#game').hidden=0;render()}
+function ffwd(){$('#wnp').hidden=1;$('#mapm').hidden=1;done=1;const f=$('#ff'),b=$('#ffb'),t=$('#fft'),L=['🗝️ Grabbing the Master Key…','🔢 Cracking the cabinet code 4-2-7…','🤕 Rescuing the passenger…','🐱 Saving the cat…','🔌 Fixing Lift 2…','🚂 Boarding the train!'];let i=0;b.style.width=0;f.hidden=0;const iv=setInterval(()=>{beep(400+i*120);t.textContent=L[i];b.style.width=((++i)/L.length*100)+'%';if(i>=L.length){clearInterval(iv);setTimeout(()=>{f.hidden=1;ride()},500)}},420)}
+/* intro */
+const ST=['⚡ Midnight. A storm swallows the old station building…','Five floors. Twenty rooms. A hurt passenger and a frightened little cat.','One last train waits at dawn — its key locked in a cabinet that wants a secret code.','Doctor G… only you can save them in time. 🚂💖'];
+function typ(el,t,cb){let i=0;const iv=setInterval(()=>{el.textContent=t.slice(0,++i);if(i>=t.length){clearInterval(iv);cb&&setTimeout(cb,800)}},35)}
+$('#go').onclick=()=>{jingle();const b=$('#go');if(b.dataset.s)return start();b.hidden=1;let i=0;const nx=()=>{if(i<ST.length)typ($('#story'),ST[i++],nx);else{b.hidden=0;b.textContent='🚂 START MISSION';b.dataset.s=1}};nx()};
+$('#mute').onclick=()=>{mute=!mute;$('#mute').textContent=mute?'🔇 Muted':'🔊 Sound'};
+/* bg */
+const bg=$('#bg');['HAPPY BDAY','DOCTOR G','🦷 FATIMA','HBD!!','🎂 YAY'].forEach((w,i)=>{const s=document.createElement('div');s.className='gf';s.textContent=w;s.style.cssText=`left:${(i*23)%70}%;top:${8+i*19}%;transform:rotate(${i%2?-8:7}deg);-webkit-text-stroke-color:${['#ff7eb6','#b79cff','#7fe0c3','#ffd86b','#ff7eb6'][i]}`;bg.appendChild(s)});
+for(let i=0;i<16;i++){const s=document.createElement('div');s.className='fl';s.textContent='🎈🎂🦷✨🎉💖🌸'.match(/./gu)[i%7];s.style.cssText=`left:${i*6.5}%;animation-duration:${9+i%6*3}s;animation-delay:${-i*2}s`;bg.appendChild(s)}
+/* confetti */
+function conf(){const c=$('#cf'),x=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;const p=[...Array(160)].map(()=>({x:Math.random()*c.width,y:-Math.random()*c.height,v:2+Math.random()*4,c:`hsl(${Math.random()*360},90%,65%)`,s:4+Math.random()*6}));let n=0;(function f(){x.clearRect(0,0,c.width,c.height);p.forEach(q=>{q.y+=q.v;q.x+=Math.sin(q.y/30);x.fillStyle=q.c;x.fillRect(q.x,q.y,q.s,q.s)});if(n++<400)requestAnimationFrame(f);else x.clearRect(0,0,c.width,c.height)})()}
+/* ride */
+const cv=$('#cv'),g=cv.getContext('2d'),R=(x,y,w,h,c)=>{g.fillStyle=c;g.fillRect(x|0,y|0,w,h)},T=(t,x,y,s,c='#3a1c4d',a='center')=>{g.font=s+"px 'Press Start 2P'";g.textAlign=a;g.fillStyle=c;g.fillText(t,x|0,y|0)};
+const SCH=420,COL=1000,TUN=1650,STA=2250,END=2060,GY=140;let cam,tt,raf,fin2;
+function stu(x,y,t,i){const w=((t*4|0)+i)%2;R(x+3,y,8,3,'#3a1c4d');R(x+4,y+2,6,6,'#ffd5b0');R(x+5,y+5,4,1,'#c0392b');R(x+3,y+8,8,6,['#ff7eb6','#b79cff','#7fe0c3'][i%3]);R(x+11,w?y+1:y+8,2,w?7:5,'#ffd5b0')}
+function bub(x,y,a,b,c){R(x-1,y-1,c+2,22,'#3a1c4d');R(x,y,c,20,'#fff');T(a,x+c/2,y+8,6);T(b,x+c/2,y+17,6)}
+function school(x,t){R(x-75,55,150,85,'#b5543d');for(let i=0;i<8;i++)R(x-75,60+i*10,150,1,'#9a4430');R(x-62,58,124,22,'#e8e0f0');T('ISLAMIC ALTA VISTA',x,68,6,'#2a3a9a');T('HIGH SCHOOL',x,77,6,'#2a3a9a');R(x-20,92,40,48,'#e8d9c0');R(x-14,98,28,42,'#2a1a2e');
+[-62,-44,24,42].forEach((o,i)=>{R(x+o,92,16,22,'#8fd3ff');stu(x+o+1,98,t,i)});bub(x-72,18,'What’s special','today? 🤔',90);if(((t*.9)|0)%3)bub(x+8,28,'Today’s Fatima’s','Birthday! 🎂',100)}
+function college(x,t){R(x-80,60,160,80,'#e3bf8e');R(x-80,60,160,6,'#c9a06b');R(x-60,68,120,24,'#fff3d6');T('PUNJAB GROUP',x,78,6,'#7a1f3d');T('OF COLLEGES',x,87,6,'#7a1f3d');T('GIRLS CAMPUS SARGODHA',x,100,5,'#3a1c4d');
+[-64,-44,26,46].forEach((o,i)=>{R(x+o,106,16,20,'#3fa37a');stu(x+o+1,110,t,i+1)});R(x-12,108,24,32,'#5a3a2e');bub(x-76,16,'What’s special','today? 🤔',90);if(((t*.9)|0)%3)bub(x+6,26,'Today’s Fatima’s','Birthday! 🎂',100)}
+function tunnel(x,t){R(x-112,58,224,82,'#7a5f8a');R(x-112,58,224,5,'#5bbf6a');R(x-90,52,26,7,'#5bbf6a');R(x+44,53,34,6,'#5bbf6a');for(let i=0;i<6;i++){R(x-100+i*36,74+(i%2)*14,16,6,'#66507a');R(x-86+i*34,104-(i%2)*8,10,5,'#8a6fa0')}
+[-1,1].forEach(s=>{const o=s<0?x-114:x+90;R(o,92,24,48,'#e8d9f5');if(s<0){R(o+3,98,21,42,'#120a24');R(o+3,98,3,3,'#e8d9f5')}else{R(o,98,21,42,'#120a24');R(o+18,98,3,3,'#e8d9f5')}});
+R(x-44,64,88,22,'#3a1c4d');R(x-42,66,84,18,'#ffd86b');T('MDCAT',x,80,11,'#3a1c4d');R(x-40,62,4,4,'#fff');R(x+36,62,4,4,'#fff');for(let i=0;i<5;i++)R(x-60+i*30,92,6,3,((t*5+i)|0)%2?'#ff7eb6':'#7fe0c3')}
+function station(x,t){R(x-130,45,260,95,'#c9ced8');R(x-130,45,260,6,'#8a93a8');R(x-130,62,260,22,'#2d3b5c');T('FAUJI FOUNDATION',x,72,7,'#fff');T('HOSPITAL',x,81,6,'#9ad8ff');for(let i=0;i<5;i++){R(x-120+i*24,92,14,16,'#a8e0c0');R(x+14+i*24,92,14,16,'#a8e0c0')}R(x-40,92,80,48,'#b9bcc4');R(x-34,98,68,42,'#1d2438');T('OPD COMPLEX',x,96,5,'#fff');R(x-130,126,260,14,'#5bbf6a');[-100,-60,60,100].forEach(o=>R(x+o,120,14,10,'#2f8f4a'));R(x+100,100,70,24,'#ffd86b');T('FUMC STATION',x+135,115,5);['🎈','🎉','🎈'].forEach((e,i)=>{g.font='14px serif';g.fillText(e,x-90+i*90,38+Math.sin(t*3+i)*3)})}
+function train(t){const p=70;R(0,GY-1,320,2,'#6b4a5e');g.fillStyle='#bfbfbf';[8,20,32,44,56].forEach(w=>R(p+w,GY-12,5,12,'#555'));R(p,100,26,36,'#b79cff');R(p+26,114,46,22,'#ff7eb6');R(p+58,102,10,12,'#3a1c4d');R(p,96,30,5,'#ffd86b');R(p+4,105,16,14,'#9ad8ff');R(p+10,112,7,7,'#ffd5b0');R(p+9,109,9,3,'#3a1c4d');R(p+12,102,3,3,'#ff5c8a');R(p+11,105,5,2,'#ffd86b');R(p+14,115,2,1,'#3a1c4d');R(p+72,126,6,10,'#ffd86b');
+g.fillStyle='#3a1c4d';[8,24,40,60].forEach(w=>{g.beginPath();g.arc(p+w,GY-6,6,0,7);g.fill();R(p+w-1+((t*8|0)%2),GY-7,2,2,'#ffd86b')});for(let i=0;i<4;i++){g.fillStyle='rgba(255,255,255,'+(.8-i*.2)+')';g.beginPath();g.arc(p+62-i*10,92-i*7-(t*10%6),4+i*2,0,7);g.fill()}}
+function frame(){const dt=.016,v=75*Math.max(.05,Math.min(1,(END-cam)/150));cam+=v*dt;tt+=dt;const t=tt;
+R(0,0,320,90,'#ffd0e4');R(0,90,320,60,'#ffe9c9');g.fillStyle='#fff3a0';g.beginPath();g.arc(250,40,16,0,7);g.fill();
+for(let i=0;i<5;i++){const cx=((i*140-cam*.2)%700+700)%700-60;R(cx,20+i%3*14,40,8,'#fff');R(cx+8,15+i%3*14,24,6,'#fff')}
+for(let x=0;x<320;x+=4){const h=30+Math.sin((x+cam*.4)/40)*12;R(x,GY-h,4,h,'#c9a8f0')}R(0,GY,320,40,'#8fd68a');for(let x=-(cam%16);x<320;x+=16)R(x,GY+3,8,3,'#6b4a5e');R(0,GY+14,320,26,'#79c47a');
+[[SCH,school],[COL,college],[TUN,tunnel],[STA,station]].forEach(([w,fn])=>{const sx=w-cam;if(sx>-170&&sx<500)fn(sx,t)});const tx=TUN-cam;g.save();if(tx>-130&&tx<450){g.beginPath();g.rect(0,0,Math.max(0,tx-92),180);g.rect(tx+92,0,330,180);g.clip()}train(t);g.restore();
+if(END-cam<2){cancelAnimationFrame(raf);return fin()}raf=requestAnimationFrame(frame)}
+function fin(){const m=$('#msg');m.hidden=0;m.innerHTML='<div id=mt></div><button data-a=re>🔄 Play Again</button>';conf();const L=['🌟🎈 Happy Birthday 🎉🎈🌟','🥼 Doctor G 🙂','May you live a long and blissful life, and may all the years of your life be full of joy 😊.','May you study hard and become the best dentist, In-sha-Allah ❣️. Best of luck for your Medical! 🍀','Ameen 🤲🌝'];let i=0;const el=$('#mt');(function n(){if(i<L.length){const p=document.createElement(i?'p':'h2');p.className=i?'':'px';p.style.fontSize=i?'':'13px';el.appendChild(p);typ(p,L[i++],n)}})()}
+$('#sk').onclick=()=>{cam=END-1;beep()};
+function ride(){$('#ride').hidden=0;$('#msg').hidden=1;cam=0;tt=0;cancelAnimationFrame(raf);jingle();frame()}
+init();runner();
+</script></body></html>
